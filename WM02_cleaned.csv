@@ -1,0 +1,601 @@
+learner_id,gender,age,age_bracket,region,classes_attended,total_classes,attendance_ratio,exam_score,completion_status,completion_60_60_rule,completion_by_rule,career_path,course_qualification,course_duration_weeks,exam_score_missing,gender_missing
+L1000,Female,28,26-30,Free State,29,40,0.725,57.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1001,Female,33,31+,KwaZulu-Natal,28,40,0.7,46.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1002,Female,33,31+,Free State,40,40,1.0,64.0,Completed,Completed,Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1003,Male,28,26-30,North West,27,40,0.675,42.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1004,Male,27,26-30,KwaZulu-Natal,18,40,0.45,20.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1005,Female,23,21-25,KwaZulu-Natal,23,40,0.575,48.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1006,Male,21,21-25,North West,21,40,0.525,60.0,Not Completed,Not Completed,Not Completed,Further Studies,12-month Tech Support Learnership,48,0,0
+L1007,Male,24,21-25,Eastern Cape,30,40,0.75,33.0,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1008,Female,23,21-25,Gauteng,30,40,0.75,36.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1009,Female,27,26-30,North West,26,40,0.65,44.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1010,Male,22,21-25,Free State,40,40,1.0,58.0,Not Completed,Not Completed,Not Completed,Self-Employed,Azure Administrator (8 weeks),8,0,0
+L1011,Male,20,16-20,Gauteng,34,40,0.85,38.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1012,Male,27,26-30,Mpumalanga,18,40,0.45,25.0,Not Completed,Not Completed,Not Completed,Further Studies,AWS Solutions Architect (12 weeks),12,0,0
+L1013,Female,26,26-30,Free State,34,40,0.85,55.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1014,Female,25,21-25,Western Cape,28,40,0.7,31.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1015,Male,22,21-25,Western Cape,27,40,0.675,80.0,Not Completed,Completed,Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1016,Male,27,26-30,Free State,19,40,0.475,46.0,Not Completed,Not Completed,Not Completed,Further Studies,AWS Solutions Architect (12 weeks),12,0,0
+L1017,Female,24,21-25,Western Cape,25,40,0.625,53.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,AWS Solutions Architect (12 weeks),12,0,0
+L1018,Male,31,31+,Eastern Cape,35,40,0.875,44.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,12-month Tech Support Learnership,48,0,0
+L1019,Male,24,21-25,KwaZulu-Natal,31,40,0.775,62.0,Completed,Completed,Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1020,Female,23,21-25,Gauteng,28,40,0.7,35.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1021,Male,20,16-20,Mpumalanga,34,40,0.85,69.0,Completed,Completed,Completed,Entrepreneurship,Python for Data Science (10 weeks),10,0,0
+L1022,Male,25,21-25,Gauteng,36,40,0.9,59.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Full-Stack Web Development (24 weeks),24,0,0
+L1023,Female,22,21-25,Eastern Cape,32,40,0.8,70.0,Completed,Completed,Completed,Entrepreneurship,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1024,Male,25,21-25,KwaZulu-Natal,39,40,0.975,25.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,AWS Solutions Architect (12 weeks),12,0,0
+L1025,Female,30,26-30,Mpumalanga,30,40,0.75,47.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1026,Male,26,26-30,Mpumalanga,18,40,0.45,38.0,Not Completed,Not Completed,Not Completed,Further Studies,Python for Data Science (10 weeks),10,0,0
+L1027,Female,27,26-30,Eastern Cape,38,40,0.95,50.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1028,Female,21,21-25,Western Cape,26,40,0.65,57.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1029,Female,27,26-30,Eastern Cape,26,40,0.65,53.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1030,Male,26,26-30,North West,35,40,0.875,45.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1031,Female,24,21-25,Mpumalanga,27,40,0.675,30.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Full-Stack Web Development (24 weeks),24,0,0
+L1032,Male,27,26-30,KwaZulu-Natal,31,40,0.775,51.0,Not Completed,Not Completed,Not Completed,Further Studies,Python for Data Science (10 weeks),10,0,0
+L1033,Female,24,21-25,Gauteng,21,40,0.525,38.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1034,Male,24,21-25,Western Cape,25,40,0.625,44.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1035,Male,28,26-30,Gauteng,40,40,1.0,80.0,Not Completed,Completed,Completed,Further Studies,Azure Administrator (8 weeks),8,0,0
+L1036,Female,27,26-30,Mpumalanga,29,40,0.725,53.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Python for Data Science (10 weeks),10,1,0
+L1037,Female,25,21-25,North West,30,40,0.75,79.0,Completed,Completed,Completed,Entrepreneurship,Full-Stack Web Development (24 weeks),24,0,0
+L1038,Female,25,21-25,North West,31,40,0.775,50.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Azure Administrator (8 weeks),8,0,0
+L1039,Male,20,16-20,Western Cape,36,40,0.9,63.0,Completed,Completed,Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1040,Male,29,26-30,North West,24,40,0.6,63.0,Not Completed,Completed,Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1041,Male,18,16-20,Limpopo,33,40,0.825,78.0,Completed,Completed,Completed,Further Studies,12-week AWS re/Start,12,0,0
+L1042,Male,21,21-25,Eastern Cape,26,40,0.65,48.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1043,Female,23,21-25,Limpopo,20,40,0.5,43.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,12-week AWS re/Start,12,0,0
+L1044,Male,20,16-20,Free State,32,40,0.8,40.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1045,Female,33,31+,Eastern Cape,25,40,0.625,54.25,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,1,1
+L1046,Female,30,26-30,Eastern Cape,22,40,0.55,47.0,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1047,Female,32,31+,Free State,20,40,0.5,45.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1048,Male,27,26-30,Limpopo,34,40,0.85,38.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1049,Male,19,16-20,Limpopo,33,40,0.825,55.0,Not Completed,Not Completed,Not Completed,Further Studies,Data Analytics Bootcamp (16 weeks),16,0,0
+L1050,Female,27,26-30,Western Cape,32,40,0.8,43.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1051,Female,27,26-30,Free State,31,40,0.775,42.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1052,Female,35,31+,Limpopo,32,40,0.8,38.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1053,Male,29,26-30,KwaZulu-Natal,24,40,0.6,55.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1054,Female,31,31+,KwaZulu-Natal,25,40,0.625,58.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1055,Female,28,26-30,Limpopo,34,40,0.85,76.0,Completed,Completed,Completed,Further Studies,Data Analytics Bootcamp (16 weeks),16,0,0
+L1056,Male,24,21-25,Free State,25,40,0.625,35.0,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1057,Male,21,21-25,North West,29,40,0.725,53.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1058,Male,27,26-30,North West,34,40,0.85,53.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Data Analytics Bootcamp (16 weeks),16,0,0
+L1059,Female,33,31+,Limpopo,28,40,0.7,82.0,Completed,Completed,Completed,Entrepreneurship,AWS Solutions Architect (12 weeks),12,0,0
+L1060,Female,29,26-30,Eastern Cape,24,40,0.6,33.0,Not Completed,Not Completed,Not Completed,Further Studies,12-month Tech Support Learnership,48,0,0
+L1061,Female,28,26-30,Mpumalanga,28,40,0.7,57.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1062,Female,28,26-30,Limpopo,29,40,0.725,39.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1063,Male,18,16-20,Limpopo,27,40,0.675,57.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1064,Female,27,26-30,North West,22,40,0.55,46.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1065,Male,27,26-30,Western Cape,24,40,0.6,47.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1066,Male,26,26-30,KwaZulu-Natal,23,40,0.575,49.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,12-week AWS re/Start,12,0,0
+L1067,Female,28,26-30,Limpopo,36,40,0.9,67.0,Completed,Completed,Completed,Further Studies,AWS Solutions Architect (12 weeks),12,0,0
+L1068,Male,19,16-20,KwaZulu-Natal,24,40,0.6,51.0,Not Completed,Not Completed,Not Completed,Further Studies,Software Testing QA (12 weeks),12,0,0
+L1069,Male,28,26-30,Gauteng,33,40,0.825,99.0,Completed,Completed,Completed,Further Studies,Python for Data Science (10 weeks),10,0,0
+L1070,Female,28,26-30,Limpopo,36,40,0.9,66.0,Completed,Completed,Completed,Self-Employed,AWS Solutions Architect (12 weeks),12,0,0
+L1071,Female,29,26-30,Free State,28,40,0.7,58.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1072,Female,22,21-25,Limpopo,28,40,0.7,42.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1073,Male,26,26-30,Free State,40,40,1.0,37.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1074,Female,29,26-30,Mpumalanga,20,40,0.5,37.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1075,Female,31,31+,North West,30,40,0.75,38.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1076,Female,22,21-25,Free State,34,40,0.85,44.0,Not Completed,Not Completed,Not Completed,Self-Employed,Data Analytics Bootcamp (16 weeks),16,0,0
+L1077,Female,27,26-30,Mpumalanga,30,40,0.75,42.0,Not Completed,Not Completed,Not Completed,Self-Employed,AWS Solutions Architect (12 weeks),12,0,0
+L1078,Female,36,31+,North West,40,40,1.0,45.0,Not Completed,Not Completed,Not Completed,Self-Employed,12-month Tech Support Learnership,48,0,0
+L1079,Female,26,26-30,Western Cape,26,40,0.65,57.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1080,Male,22,21-25,Gauteng,29,40,0.725,55.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1081,Female,30,26-30,Western Cape,22,40,0.55,40.0,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1082,Female,23,21-25,Eastern Cape,26,40,0.65,68.0,Completed,Completed,Completed,Further Studies,Azure Administrator (8 weeks),8,0,0
+L1083,Male,28,26-30,Gauteng,22,40,0.55,55.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1084,Female,36,31+,Western Cape,36,40,0.9,37.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1085,Male,23,21-25,Free State,37,40,0.925,46.0,Not Completed,Not Completed,Not Completed,Further Studies,12-week AWS re/Start,12,0,0
+L1086,Female,28,26-30,Eastern Cape,34,40,0.85,42.0,Not Completed,Not Completed,Not Completed,Further Studies,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1087,Male,25,21-25,Free State,10,40,0.25,23.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1088,Male,24,21-25,Free State,22,40,0.55,63.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1089,Male,18,16-20,KwaZulu-Natal,27,40,0.675,49.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1090,Female,33,31+,Gauteng,21,40,0.525,58.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1091,Female,26,26-30,Mpumalanga,24,40,0.6,51.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,1
+L1092,Male,26,26-30,Mpumalanga,26,40,0.65,48.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1093,Male,24,21-25,Limpopo,30,40,0.75,53.1,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,1,0
+L1094,Male,33,31+,Mpumalanga,22,40,0.55,70.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Software Testing QA (12 weeks),12,0,0
+L1095,Male,16,16-20,KwaZulu-Natal,29,40,0.725,55.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1096,Male,27,26-30,Eastern Cape,26,40,0.65,45.0,Not Completed,Not Completed,Not Completed,Further Studies,AWS Solutions Architect (12 weeks),12,0,0
+L1097,Female,23,21-25,Free State,26,40,0.65,57.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1098,Male,27,26-30,Western Cape,25,40,0.625,57.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,AWS Solutions Architect (12 weeks),12,0,0
+L1099,Female,27,26-30,Free State,34,40,0.85,61.0,Completed,Completed,Completed,Entrepreneurship,Full-Stack Web Development (24 weeks),24,0,0
+L1100,Male,21,21-25,North West,26,40,0.65,55.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1101,Female,29,26-30,Eastern Cape,29,40,0.725,51.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,12-month Tech Support Learnership,48,0,0
+L1102,Male,32,31+,Western Cape,26,40,0.65,54.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,12-month Tech Support Learnership,48,0,0
+L1103,Female,24,21-25,Mpumalanga,28,40,0.7,61.0,Completed,Completed,Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1104,Female,30,26-30,Limpopo,34,40,0.85,69.0,Completed,Completed,Completed,Further Studies,Python for Data Science (10 weeks),10,0,0
+L1105,Male,26,26-30,Mpumalanga,34,40,0.85,49.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,AWS Solutions Architect (12 weeks),12,0,0
+L1106,Female,27,26-30,Limpopo,29,40,0.725,51.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,1
+L1107,Male,28,26-30,North West,25,40,0.625,72.0,Completed,Completed,Completed,Further Studies,Data Analytics Bootcamp (16 weeks),16,0,0
+L1108,Female,20,16-20,Western Cape,22,40,0.55,57.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1109,Female,29,26-30,Free State,33,40,0.825,60.0,Completed,Completed,Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1110,Female,25,21-25,North West,24,40,0.6,46.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1111,Male,22,21-25,Mpumalanga,35,40,0.875,52.0,Not Completed,Not Completed,Not Completed,Further Studies,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1112,Male,21,21-25,Limpopo,28,40,0.7,53.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1113,Female,23,21-25,Free State,25,40,0.625,49.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1114,Male,27,26-30,Western Cape,26,40,0.65,41.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1115,Female,27,26-30,KwaZulu-Natal,21,40,0.525,26.0,Not Completed,Not Completed,Not Completed,Further Studies,Data Analytics Bootcamp (16 weeks),16,0,0
+L1116,Female,22,21-25,Free State,28,40,0.7,52.0,Not Completed,Not Completed,Not Completed,Further Studies,Data Analytics Bootcamp (16 weeks),16,0,0
+L1117,Female,33,31+,KwaZulu-Natal,35,40,0.875,53.0,Not Completed,Not Completed,Not Completed,Further Studies,Data Analytics Bootcamp (16 weeks),16,0,0
+L1118,Female,25,21-25,North West,23,40,0.575,44.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1119,Female,24,21-25,Limpopo,31,40,0.775,41.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1120,Female,28,26-30,Eastern Cape,39,40,0.975,56.0,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1121,Male,28,26-30,Gauteng,34,40,0.85,48.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1122,Male,27,26-30,Limpopo,30,40,0.75,51.0,Not Completed,Not Completed,Not Completed,Further Studies,Full-Stack Web Development (24 weeks),24,0,0
+L1123,Female,22,21-25,Free State,30,40,0.75,56.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1124,Male,33,31+,North West,35,40,0.875,80.0,Completed,Completed,Completed,Entrepreneurship,Full-Stack Web Development (24 weeks),24,0,0
+L1125,Male,22,21-25,Gauteng,35,40,0.875,56.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1126,Female,36,31+,Eastern Cape,25,40,0.625,37.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1127,Male,23,21-25,Western Cape,17,40,0.425,34.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1128,Male,22,21-25,North West,30,40,0.75,54.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1129,Male,35,31+,North West,35,40,0.875,48.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1130,Female,21,21-25,Free State,32,40,0.8,35.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1131,Female,35,31+,Mpumalanga,37,40,0.925,51.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Full-Stack Web Development (24 weeks),24,0,0
+L1132,Female,17,16-20,North West,38,40,0.95,54.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1133,Female,32,31+,Eastern Cape,20,40,0.5,36.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1134,Female,26,26-30,North West,30,40,0.75,45.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1135,Female,29,26-30,KwaZulu-Natal,23,40,0.575,43.0,Not Completed,Not Completed,Not Completed,Self-Employed,Software Testing QA (12 weeks),12,0,0
+L1136,Female,26,26-30,Limpopo,33,40,0.825,61.0,Completed,Completed,Completed,Entrepreneurship,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1137,Female,20,16-20,North West,20,40,0.5,57.0,Not Completed,Not Completed,Not Completed,Further Studies,12-week AWS re/Start,12,0,1
+L1138,Male,27,26-30,KwaZulu-Natal,25,40,0.625,65.0,Completed,Completed,Completed,Self-Employed,Azure Administrator (8 weeks),8,0,0
+L1139,Female,26,26-30,Gauteng,37,40,0.925,56.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1140,Female,36,31+,North West,40,40,1.0,56.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1141,Female,30,26-30,Eastern Cape,33,40,0.825,69.0,Completed,Completed,Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1142,Female,21,21-25,Gauteng,34,40,0.85,65.0,Completed,Completed,Completed,Further Studies,Data Analytics Bootcamp (16 weeks),16,0,0
+L1143,Male,17,16-20,Limpopo,22,40,0.55,19.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1144,Female,24,21-25,Free State,34,40,0.85,84.0,Not Completed,Completed,Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1145,Male,26,26-30,Free State,39,40,0.975,40.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1146,Female,17,16-20,North West,29,40,0.725,53.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Azure Administrator (8 weeks),8,0,0
+L1147,Female,25,21-25,Limpopo,17,40,0.425,39.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1148,Female,19,16-20,North West,34,40,0.85,57.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1149,Male,21,21-25,North West,26,40,0.65,34.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1150,Male,25,21-25,North West,35,40,0.875,42.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1151,Male,28,26-30,KwaZulu-Natal,26,40,0.65,38.0,Not Completed,Not Completed,Not Completed,Further Studies,Software Testing QA (12 weeks),12,0,0
+L1152,Male,25,21-25,North West,23,40,0.575,38.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1153,Male,20,16-20,Gauteng,40,40,1.0,58.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1154,Male,22,21-25,KwaZulu-Natal,31,40,0.775,49.0,Not Completed,Not Completed,Not Completed,Further Studies,Azure Administrator (8 weeks),8,0,0
+L1155,Female,24,21-25,Eastern Cape,33,40,0.825,61.0,Completed,Completed,Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1156,Female,23,21-25,KwaZulu-Natal,26,40,0.65,43.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1157,Female,16,16-20,North West,20,40,0.5,58.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1158,Female,34,31+,North West,28,40,0.7,56.0,Not Completed,Not Completed,Not Completed,Further Studies,AWS Solutions Architect (12 weeks),12,0,0
+L1159,Female,27,26-30,North West,40,40,1.0,75.0,Completed,Completed,Completed,Entrepreneurship,Python for Data Science (10 weeks),10,0,0
+L1160,Female,25,21-25,KwaZulu-Natal,24,40,0.6,26.0,Not Completed,Not Completed,Not Completed,Further Studies,Python for Data Science (10 weeks),10,0,0
+L1161,Female,27,26-30,KwaZulu-Natal,25,40,0.625,29.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1162,Male,22,21-25,Mpumalanga,23,40,0.575,65.0,Not Completed,Not Completed,Not Completed,Further Studies,AWS Solutions Architect (12 weeks),12,0,0
+L1163,Female,30,26-30,Gauteng,29,40,0.725,67.0,Completed,Completed,Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1164,Male,26,26-30,Western Cape,24,40,0.6,64.0,Not Completed,Completed,Completed,Self-Employed,Python for Data Science (10 weeks),10,0,0
+L1165,Female,28,26-30,Mpumalanga,23,40,0.575,43.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1166,Male,21,21-25,Mpumalanga,21,40,0.525,54.0,Not Completed,Not Completed,Not Completed,Self-Employed,AWS Solutions Architect (12 weeks),12,0,0
+L1167,Female,35,31+,Western Cape,21,40,0.525,51.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1168,Female,22,21-25,KwaZulu-Natal,27,40,0.675,40.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1169,Male,21,21-25,Eastern Cape,30,40,0.75,40.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1170,Male,27,26-30,KwaZulu-Natal,29,40,0.725,46.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1171,Female,21,21-25,Free State,26,40,0.65,56.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1172,Female,28,26-30,Gauteng,24,40,0.6,47.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1173,Male,29,26-30,Free State,19,40,0.475,49.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1174,Female,22,21-25,Gauteng,33,40,0.825,43.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1175,Male,16,16-20,Western Cape,20,40,0.5,42.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1176,Female,27,26-30,Gauteng,24,40,0.6,53.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1177,Male,17,16-20,North West,29,40,0.725,34.0,Not Completed,Not Completed,Not Completed,Further Studies,Data Analytics Bootcamp (16 weeks),16,0,0
+L1178,Male,22,21-25,North West,30,40,0.75,39.0,Not Completed,Not Completed,Not Completed,Further Studies,12-month Tech Support Learnership,48,0,0
+L1179,Female,24,21-25,KwaZulu-Natal,36,40,0.9,47.0,Not Completed,Not Completed,Not Completed,Further Studies,Azure Administrator (8 weeks),8,0,0
+L1180,Female,30,26-30,Free State,23,40,0.575,52.0,Not Completed,Not Completed,Not Completed,Further Studies,Python for Data Science (10 weeks),10,0,0
+L1181,Male,33,31+,Gauteng,15,40,0.375,30.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,AWS Solutions Architect (12 weeks),12,0,0
+L1182,Female,28,26-30,Limpopo,28,40,0.7,53.0,Not Completed,Not Completed,Not Completed,Further Studies,AWS Solutions Architect (12 weeks),12,0,0
+L1183,Male,22,21-25,Limpopo,30,40,0.75,48.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1184,Male,31,31+,Free State,31,40,0.775,55.0,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1185,Female,23,21-25,Limpopo,27,40,0.675,42.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1186,Male,27,26-30,Western Cape,27,40,0.675,51.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1187,Male,36,31+,North West,35,40,0.875,51.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1188,Male,32,31+,KwaZulu-Natal,27,40,0.675,24.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1189,Male,20,16-20,Mpumalanga,18,40,0.45,36.0,Not Completed,Not Completed,Not Completed,Further Studies,Data Analytics Bootcamp (16 weeks),16,0,0
+L1190,Male,26,26-30,Mpumalanga,40,40,1.0,61.0,Completed,Completed,Completed,Entrepreneurship,12-week AWS re/Start,12,0,0
+L1191,Female,24,21-25,North West,34,40,0.85,26.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,1
+L1192,Male,27,26-30,Western Cape,34,40,0.85,35.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1193,Female,31,31+,North West,32,40,0.8,47.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1194,Male,29,26-30,Mpumalanga,40,40,1.0,62.0,Completed,Completed,Completed,Self-Employed,Full-Stack Web Development (24 weeks),24,0,0
+L1195,Female,27,26-30,North West,27,40,0.675,38.0,Not Completed,Not Completed,Not Completed,Further Studies,Data Analytics Bootcamp (16 weeks),16,0,0
+L1196,Male,30,26-30,Gauteng,24,40,0.6,47.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,AWS Solutions Architect (12 weeks),12,0,0
+L1197,Male,23,21-25,Free State,32,40,0.8,55.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1198,Male,31,31+,Western Cape,26,40,0.65,44.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,AWS Solutions Architect (12 weeks),12,0,0
+L1199,Male,21,21-25,Gauteng,27,40,0.675,52.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1200,Female,29,26-30,Limpopo,24,40,0.6,56.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1201,Male,32,31+,Limpopo,32,40,0.8,75.0,Completed,Completed,Completed,Further Studies,12-week AWS re/Start,12,0,0
+L1202,Male,22,21-25,North West,22,40,0.55,22.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1203,Female,33,31+,KwaZulu-Natal,33,40,0.825,52.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1204,Male,27,26-30,Limpopo,23,40,0.575,74.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1205,Male,26,26-30,Mpumalanga,30,40,0.75,59.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1206,Male,28,26-30,Eastern Cape,31,40,0.775,41.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1207,Female,28,26-30,Gauteng,40,40,1.0,75.0,Completed,Completed,Completed,Entrepreneurship,Python for Data Science (10 weeks),10,0,0
+L1208,Male,33,31+,Eastern Cape,26,40,0.65,36.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Full-Stack Web Development (24 weeks),24,0,0
+L1209,Female,25,21-25,KwaZulu-Natal,30,40,0.75,63.0,Completed,Completed,Completed,Further Studies,Full-Stack Web Development (24 weeks),24,0,0
+L1210,Male,17,16-20,Limpopo,39,40,0.975,54.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1211,Male,23,21-25,Western Cape,23,40,0.575,25.0,Not Completed,Not Completed,Not Completed,Further Studies,Data Analytics Bootcamp (16 weeks),16,0,0
+L1212,Male,30,26-30,Mpumalanga,30,40,0.75,35.0,Not Completed,Not Completed,Not Completed,Further Studies,Python for Data Science (10 weeks),10,0,0
+L1213,Male,19,16-20,Gauteng,27,40,0.675,67.0,Completed,Completed,Completed,Further Studies,Data Analytics Bootcamp (16 weeks),16,0,1
+L1214,Male,24,21-25,Mpumalanga,20,40,0.5,39.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1215,Female,24,21-25,KwaZulu-Natal,13,40,0.325,36.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1216,Female,24,21-25,Mpumalanga,34,40,0.85,75.0,Completed,Completed,Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1217,Male,31,31+,Limpopo,28,40,0.7,36.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1218,Female,38,31+,Free State,30,40,0.75,51.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1219,Female,25,21-25,Free State,31,40,0.775,49.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,1
+L1220,Female,28,26-30,Western Cape,33,40,0.825,65.0,Completed,Completed,Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1221,Female,23,21-25,Free State,26,40,0.65,80.0,Not Completed,Completed,Completed,Entrepreneurship,Python for Data Science (10 weeks),10,0,1
+L1222,Male,24,21-25,Free State,26,40,0.65,53.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1223,Female,26,26-30,Limpopo,40,40,1.0,55.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1224,Male,20,16-20,Eastern Cape,20,40,0.5,42.9,Not Completed,Not Completed,Not Completed,Entrepreneurship,12-month Tech Support Learnership,48,0,0
+L1225,Male,26,26-30,Limpopo,28,40,0.7,51.0,Not Completed,Not Completed,Not Completed,Further Studies,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1226,Male,20,16-20,Limpopo,15,40,0.375,57.0,Not Completed,Not Completed,Not Completed,Self-Employed,12-week AWS re/Start,12,0,0
+L1227,Female,30,26-30,Limpopo,24,40,0.6,59.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1228,Female,31,31+,Free State,17,40,0.425,37.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1229,Female,23,21-25,Eastern Cape,33,40,0.825,57.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1230,Female,22,21-25,North West,33,40,0.825,64.0,Completed,Completed,Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1231,Female,32,31+,Eastern Cape,21,40,0.525,49.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1232,Female,16,16-20,Free State,33,40,0.825,57.0,Not Completed,Not Completed,Not Completed,Further Studies,Python for Data Science (10 weeks),10,0,1
+L1233,Male,17,16-20,KwaZulu-Natal,31,40,0.775,50.0,Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1234,Female,16,16-20,North West,37,40,0.925,67.2,Completed,Completed,Completed,Further Studies,AWS Solutions Architect (12 weeks),12,0,0
+L1235,Female,28,26-30,Eastern Cape,15,40,0.375,77.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Software Testing QA (12 weeks),12,0,0
+L1236,Female,18,16-20,Western Cape,34,40,0.85,54.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Python for Data Science (10 weeks),10,0,0
+L1237,Male,29,26-30,Free State,39,40,0.975,34.6,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1238,Female,30,26-30,Mpumalanga,34,40,0.85,38.0,Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1239,Male,27,26-30,Gauteng,40,40,1.0,41.0,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1240,Female,19,16-20,KwaZulu-Natal,22,40,0.55,50.0,Completed,Not Completed,Not Completed,Self-Employed,Software Testing QA (12 weeks),12,0,1
+L1241,Male,29,26-30,Western Cape,16,40,0.4,44.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1242,Male,26,26-30,Eastern Cape,28,40,0.7,45.4,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1243,Male,21,21-25,Eastern Cape,17,40,0.425,40.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Data Analytics Bootcamp (16 weeks),16,0,0
+L1244,Female,26,26-30,Mpumalanga,31,40,0.775,36.0,Not Completed,Not Completed,Not Completed,Further Studies,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1245,Male,28,26-30,Eastern Cape,21,40,0.525,32.0,Not Completed,Not Completed,Not Completed,Further Studies,AWS Solutions Architect (12 weeks),12,0,0
+L1246,Female,20,16-20,Limpopo,37,40,0.925,37.1,Not Completed,Not Completed,Not Completed,Further Studies,12-week AWS re/Start,12,0,0
+L1247,Female,27,26-30,North West,22,40,0.55,24.0,Completed,Not Completed,Not Completed,Entrepreneurship,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1248,Male,35,31+,Western Cape,27,40,0.675,58.2,Not Completed,Not Completed,Not Completed,Entrepreneurship,Software Testing QA (12 weeks),12,0,0
+L1249,Male,22,21-25,Eastern Cape,23,40,0.575,40.9,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1250,Male,20,16-20,Gauteng,21,40,0.525,59.0,Completed,Not Completed,Not Completed,Entrepreneurship,12-month Tech Support Learnership,48,0,0
+L1251,Female,27,26-30,Gauteng,40,40,1.0,64.0,Completed,Completed,Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1252,Female,25,21-25,North West,27,40,0.675,59.0,Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1253,Female,17,16-20,Western Cape,15,40,0.375,65.0,Not Completed,Not Completed,Not Completed,Further Studies,Azure Administrator (8 weeks),8,0,0
+L1254,Female,21,21-25,Western Cape,33,40,0.825,39.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1255,Female,23,21-25,KwaZulu-Natal,27,40,0.675,55.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,1,0
+L1256,Male,34,31+,Gauteng,18,40,0.45,77.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Full-Stack Web Development (24 weeks),24,0,0
+L1257,Male,24,21-25,Limpopo,34,40,0.85,50.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1258,Male,24,21-25,Gauteng,34,40,0.85,42.3,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1259,Male,28,26-30,KwaZulu-Natal,24,40,0.6,57.7,Not Completed,Not Completed,Not Completed,Self-Employed,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1260,Female,29,26-30,Mpumalanga,20,40,0.5,53.8,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1261,Female,19,16-20,Gauteng,21,40,0.525,38.0,Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1262,Male,29,26-30,KwaZulu-Natal,17,40,0.425,49.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1263,Male,29,26-30,Gauteng,39,40,0.975,69.0,Completed,Completed,Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1264,Female,26,26-30,North West,19,40,0.475,60.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,12-month Tech Support Learnership,48,0,1
+L1265,Female,31,31+,Free State,39,40,0.975,75.0,Completed,Completed,Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1266,Male,28,26-30,KwaZulu-Natal,32,40,0.8,34.6,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1267,Male,33,31+,Mpumalanga,27,40,0.675,32.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1268,Female,31,31+,Eastern Cape,31,40,0.775,44.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1269,Female,27,26-30,Gauteng,17,40,0.425,76.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1270,Male,19,16-20,Free State,16,40,0.4,53.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1271,Female,26,26-30,KwaZulu-Natal,39,40,0.975,62.0,Completed,Completed,Completed,Further Studies,12-month Tech Support Learnership,48,0,0
+L1272,Female,26,26-30,Eastern Cape,32,40,0.8,60.0,Completed,Completed,Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1273,Female,33,31+,Free State,19,40,0.475,34.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1274,Female,19,16-20,Gauteng,25,40,0.625,68.0,Completed,Completed,Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1275,Male,28,26-30,North West,17,40,0.425,39.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1276,Male,24,21-25,Gauteng,19,40,0.475,46.9,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1277,Female,22,21-25,KwaZulu-Natal,30,40,0.75,50.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1278,Male,25,21-25,KwaZulu-Natal,28,40,0.7,50.3,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1279,Male,39,31+,North West,40,40,1.0,70.6,Completed,Completed,Completed,Seeking Employment,Full-Stack Web Development (24 weeks),24,0,0
+L1280,Male,23,21-25,Limpopo,31,40,0.775,36.0,Not Completed,Not Completed,Not Completed,Further Studies,AWS Solutions Architect (12 weeks),12,0,0
+L1281,Female,27,26-30,Free State,26,40,0.65,69.0,Completed,Completed,Completed,Further Studies,Azure Administrator (8 weeks),8,0,0
+L1282,Male,28,26-30,Western Cape,40,40,1.0,48.3,Not Completed,Not Completed,Not Completed,Further Studies,Software Testing QA (12 weeks),12,0,0
+L1283,Female,16,16-20,Mpumalanga,20,40,0.5,59.0,Not Completed,Not Completed,Not Completed,Further Studies,Software Testing QA (12 weeks),12,0,0
+L1284,Female,28,26-30,Limpopo,40,40,1.0,57.8,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1285,Male,23,21-25,Eastern Cape,20,40,0.5,49.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1286,Female,34,31+,KwaZulu-Natal,22,40,0.55,71.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1287,Female,17,16-20,North West,26,40,0.65,35.0,Not Completed,Not Completed,Not Completed,Self-Employed,Data Analytics Bootcamp (16 weeks),16,0,0
+L1288,Female,31,31+,Western Cape,23,40,0.575,50.9,Not Completed,Not Completed,Not Completed,Entrepreneurship,12-month Tech Support Learnership,48,0,0
+L1289,Female,29,26-30,Limpopo,22,40,0.55,51.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,12-week AWS re/Start,12,0,0
+L1290,Female,17,16-20,Eastern Cape,16,40,0.4,63.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1291,Female,21,21-25,Eastern Cape,15,40,0.375,45.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1292,Female,32,31+,KwaZulu-Natal,15,40,0.375,52.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Data Analytics Bootcamp (16 weeks),16,0,0
+L1293,Female,21,21-25,KwaZulu-Natal,27,40,0.675,83.0,Completed,Completed,Completed,Further Studies,Data Analytics Bootcamp (16 weeks),16,0,0
+L1294,Male,17,16-20,Eastern Cape,28,40,0.7,65.8,Completed,Completed,Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1295,Female,26,26-30,North West,38,40,0.95,62.0,Completed,Completed,Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1296,Female,23,21-25,Limpopo,37,40,0.925,43.0,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1297,Male,30,26-30,North West,40,40,1.0,41.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1298,Female,26,26-30,North West,33,40,0.825,58.7,Completed,Not Completed,Not Completed,Further Studies,AWS Solutions Architect (12 weeks),12,0,0
+L1299,Male,21,21-25,KwaZulu-Natal,31,40,0.775,40.8,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1300,Male,37,31+,Free State,37,40,0.925,49.0,Not Completed,Not Completed,Not Completed,Further Studies,12-month Tech Support Learnership,48,0,0
+L1301,Female,27,26-30,Limpopo,33,40,0.825,62.0,Completed,Completed,Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1302,Female,23,21-25,North West,24,40,0.6,52.0,Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1303,Male,25,21-25,Free State,38,40,0.95,47.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1304,Male,24,21-25,KwaZulu-Natal,28,40,0.7,54.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Full-Stack Web Development (24 weeks),24,0,0
+L1305,Female,18,16-20,Gauteng,29,40,0.725,71.0,Completed,Completed,Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1306,Male,31,31+,North West,35,40,0.875,45.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Python for Data Science (10 weeks),10,0,0
+L1307,Female,26,26-30,Limpopo,33,40,0.825,59.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Full-Stack Web Development (24 weeks),24,0,0
+L1308,Male,30,26-30,Limpopo,35,40,0.875,69.0,Completed,Completed,Completed,Entrepreneurship,12-week AWS re/Start,12,0,0
+L1309,Female,33,31+,Gauteng,21,40,0.525,74.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1310,Female,24,21-25,Eastern Cape,40,40,1.0,53.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1311,Female,35,31+,Western Cape,19,40,0.475,43.0,Not Completed,Not Completed,Not Completed,Further Studies,Data Analytics Bootcamp (16 weeks),16,0,0
+L1312,Male,27,26-30,Gauteng,23,40,0.575,38.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1313,Male,28,26-30,Limpopo,20,40,0.5,56.6,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1314,Male,19,16-20,KwaZulu-Natal,38,40,0.95,47.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1315,Male,27,26-30,Gauteng,23,40,0.575,49.349999999999994,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,1,0
+L1316,Female,29,26-30,Western Cape,35,40,0.875,49.4,Not Completed,Not Completed,Not Completed,Entrepreneurship,12-month Tech Support Learnership,48,0,0
+L1317,Female,23,21-25,Western Cape,31,40,0.775,58.0,Not Completed,Not Completed,Not Completed,Further Studies,12-month Tech Support Learnership,48,0,0
+L1318,Female,16,16-20,Free State,38,40,0.95,35.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1319,Male,29,26-30,Eastern Cape,21,40,0.525,51.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1320,Female,23,21-25,Free State,19,40,0.475,65.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1321,Female,25,21-25,Limpopo,38,40,0.95,50.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1322,Male,27,26-30,Free State,16,40,0.4,61.3,Not Completed,Not Completed,Not Completed,Entrepreneurship,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1323,Male,23,21-25,Limpopo,31,40,0.775,43.8,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1324,Male,32,31+,Gauteng,38,40,0.95,43.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1325,Male,25,21-25,Free State,23,40,0.575,70.7,Not Completed,Not Completed,Not Completed,Seeking Employment,Full-Stack Web Development (24 weeks),24,0,0
+L1326,Male,21,21-25,KwaZulu-Natal,40,40,1.0,36.4,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1327,Female,25,21-25,Limpopo,33,40,0.825,64.0,Completed,Completed,Completed,Entrepreneurship,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1328,Male,24,21-25,KwaZulu-Natal,30,40,0.75,57.0,Not Completed,Not Completed,Not Completed,Further Studies,Software Testing QA (12 weeks),12,0,0
+L1329,Male,25,21-25,Mpumalanga,21,40,0.525,51.0,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1330,Male,26,26-30,North West,16,40,0.4,47.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1331,Female,31,31+,North West,29,40,0.725,50.0,Completed,Not Completed,Not Completed,Entrepreneurship,Python for Data Science (10 weeks),10,0,1
+L1332,Male,26,26-30,Free State,40,40,1.0,38.0,Not Completed,Not Completed,Not Completed,Further Studies,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1333,Male,33,31+,Gauteng,40,40,1.0,47.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1334,Female,29,26-30,Western Cape,34,40,0.85,47.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1335,Female,34,31+,Mpumalanga,39,40,0.975,37.0,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1336,Female,27,26-30,KwaZulu-Natal,26,40,0.65,61.4,Completed,Completed,Completed,Further Studies,Python for Data Science (10 weeks),10,0,0
+L1337,Male,28,26-30,Limpopo,26,40,0.65,60.0,Completed,Completed,Completed,Entrepreneurship,Python for Data Science (10 weeks),10,0,0
+L1338,Female,33,31+,North West,23,40,0.575,68.2,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,1
+L1339,Female,23,21-25,Free State,40,40,1.0,27.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1340,Female,27,26-30,Free State,23,40,0.575,53.4,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1341,Male,24,21-25,Free State,16,40,0.4,53.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1342,Female,28,26-30,Western Cape,24,40,0.6,43.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1343,Male,26,26-30,Eastern Cape,22,40,0.55,47.0,Not Completed,Not Completed,Not Completed,Further Studies,12-week AWS re/Start,12,0,0
+L1344,Female,35,31+,Eastern Cape,17,40,0.425,64.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1345,Female,36,31+,Gauteng,28,40,0.7,52.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Full-Stack Web Development (24 weeks),24,0,0
+L1346,Male,21,21-25,Western Cape,23,40,0.575,56.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1347,Male,24,21-25,Gauteng,40,40,1.0,54.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Azure Administrator (8 weeks),8,0,0
+L1348,Female,26,26-30,KwaZulu-Natal,35,40,0.875,63.0,Completed,Completed,Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1349,Male,28,26-30,Western Cape,29,40,0.725,34.0,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1350,Female,27,26-30,Free State,36,40,0.9,46.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,AWS Solutions Architect (12 weeks),12,0,0
+L1351,Female,27,26-30,North West,19,40,0.475,46.1,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1352,Female,16,16-20,Eastern Cape,15,40,0.375,50.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1353,Female,18,16-20,KwaZulu-Natal,31,40,0.775,61.0,Completed,Completed,Completed,Entrepreneurship,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1354,Female,26,26-30,KwaZulu-Natal,15,40,0.375,47.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1355,Male,30,26-30,North West,29,40,0.725,52.0,Not Completed,Not Completed,Not Completed,Further Studies,12-month Tech Support Learnership,48,0,0
+L1356,Male,26,26-30,Gauteng,35,40,0.875,49.3,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1357,Female,25,21-25,Gauteng,40,40,1.0,50.0,Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1358,Female,21,21-25,Free State,35,40,0.875,58.0,Not Completed,Not Completed,Not Completed,Further Studies,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1359,Male,24,21-25,North West,25,40,0.625,52.0,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1360,Female,24,21-25,Free State,38,40,0.95,80.0,Completed,Completed,Completed,Entrepreneurship,12-month Tech Support Learnership,48,0,0
+L1361,Female,21,21-25,North West,31,40,0.775,80.0,Completed,Completed,Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1362,Female,25,21-25,Gauteng,22,40,0.55,69.6,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1363,Male,30,26-30,Gauteng,30,40,0.75,79.0,Completed,Completed,Completed,Further Studies,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1364,Male,29,26-30,Gauteng,25,40,0.625,50.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1365,Female,21,21-25,Mpumalanga,17,40,0.425,37.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1366,Male,21,21-25,Free State,21,40,0.525,48.6,Not Completed,Not Completed,Not Completed,Further Studies,12-month Tech Support Learnership,48,0,0
+L1367,Female,32,31+,Limpopo,38,40,0.95,49.7,Not Completed,Not Completed,Not Completed,Entrepreneurship,Software Testing QA (12 weeks),12,0,0
+L1368,Female,28,26-30,Gauteng,39,40,0.975,71.0,Completed,Completed,Completed,Seeking Employment,Full-Stack Web Development (24 weeks),24,0,0
+L1369,Female,24,21-25,Mpumalanga,32,40,0.8,65.0,Completed,Completed,Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1370,Male,25,21-25,Limpopo,29,40,0.725,48.0,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1371,Female,22,21-25,Free State,21,40,0.525,70.3,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1372,Female,24,21-25,Limpopo,15,40,0.375,45.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1373,Female,26,26-30,North West,32,40,0.8,36.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,12-week AWS re/Start,12,0,0
+L1374,Female,33,31+,Mpumalanga,22,40,0.55,56.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Software Testing QA (12 weeks),12,0,0
+L1375,Male,18,16-20,Eastern Cape,26,40,0.65,26.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1376,Male,22,21-25,Gauteng,34,40,0.85,60.0,Completed,Completed,Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1377,Male,24,21-25,Western Cape,23,40,0.575,46.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1378,Female,27,26-30,KwaZulu-Natal,25,40,0.625,77.0,Completed,Completed,Completed,Further Studies,Data Analytics Bootcamp (16 weeks),16,0,0
+L1379,Female,32,31+,Limpopo,28,40,0.7,68.0,Not Completed,Completed,Completed,Entrepreneurship,12-week AWS re/Start,12,0,0
+L1380,Female,23,21-25,North West,32,40,0.8,41.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,12-month Tech Support Learnership,48,0,1
+L1381,Male,27,26-30,Mpumalanga,27,40,0.675,46.0,Not Completed,Not Completed,Not Completed,Self-Employed,Data Analytics Bootcamp (16 weeks),16,0,0
+L1382,Female,27,26-30,Gauteng,34,40,0.85,35.0,Completed,Not Completed,Not Completed,Entrepreneurship,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1383,Female,31,31+,North West,39,40,0.975,22.9,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1384,Female,23,21-25,Limpopo,15,40,0.375,47.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1385,Female,16,16-20,Free State,34,40,0.85,66.0,Completed,Completed,Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1386,Female,24,21-25,Gauteng,35,40,0.875,43.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1387,Female,25,21-25,Mpumalanga,25,40,0.625,49.9,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1388,Male,25,21-25,North West,34,40,0.85,71.0,Completed,Completed,Completed,Entrepreneurship,Software Testing QA (12 weeks),12,0,0
+L1389,Female,25,21-25,North West,22,40,0.55,43.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1390,Female,26,26-30,Gauteng,26,40,0.65,38.8,Completed,Not Completed,Not Completed,Further Studies,12-month Tech Support Learnership,48,0,0
+L1391,Female,19,16-20,Eastern Cape,29,40,0.725,36.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1392,Female,25,21-25,KwaZulu-Natal,30,40,0.75,47.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1393,Male,27,26-30,North West,23,40,0.575,44.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1394,Female,32,31+,Gauteng,16,40,0.4,71.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1395,Female,35,31+,North West,34,40,0.85,40.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1396,Male,24,21-25,Gauteng,35,40,0.875,54.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1397,Female,31,31+,North West,27,40,0.675,48.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Full-Stack Web Development (24 weeks),24,0,0
+L1398,Male,28,26-30,Mpumalanga,15,40,0.375,64.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1399,Male,23,21-25,North West,30,40,0.75,61.0,Completed,Completed,Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1400,Female,29,26-30,Limpopo,16,40,0.4,58.0,Completed,Not Completed,Not Completed,Further Studies,Software Testing QA (12 weeks),12,0,0
+L1401,Male,22,21-25,KwaZulu-Natal,39,40,0.975,58.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1402,Female,33,31+,Limpopo,36,40,0.9,31.7,Not Completed,Not Completed,Not Completed,Entrepreneurship,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1403,Male,24,21-25,Limpopo,21,40,0.525,36.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1404,Female,30,26-30,Mpumalanga,33,40,0.825,57.3,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1405,Female,26,26-30,Eastern Cape,18,40,0.45,68.4,Not Completed,Not Completed,Not Completed,Further Studies,Software Testing QA (12 weeks),12,0,0
+L1406,Female,21,21-25,Limpopo,30,40,0.75,72.0,Completed,Completed,Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1407,Female,27,26-30,Western Cape,17,40,0.425,55.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,1,0
+L1408,Male,24,21-25,Free State,19,40,0.475,53.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1409,Female,16,16-20,KwaZulu-Natal,20,40,0.5,48.7,Not Completed,Not Completed,Not Completed,Entrepreneurship,Software Testing QA (12 weeks),12,0,0
+L1410,Male,21,21-25,Gauteng,24,40,0.6,36.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1411,Male,26,26-30,Limpopo,35,40,0.875,41.0,Not Completed,Not Completed,Not Completed,Further Studies,Data Analytics Bootcamp (16 weeks),16,0,0
+L1412,Female,26,26-30,KwaZulu-Natal,24,40,0.6,53.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1413,Male,27,26-30,Western Cape,39,40,0.975,34.3,Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1414,Female,28,26-30,Free State,16,40,0.4,70.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1415,Male,24,21-25,Free State,36,40,0.9,60.0,Completed,Completed,Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1416,Female,26,26-30,North West,24,40,0.6,41.0,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1417,Male,29,26-30,Gauteng,40,40,1.0,63.0,Completed,Completed,Completed,Self-Employed,Python for Data Science (10 weeks),10,0,0
+L1418,Female,34,31+,Western Cape,17,40,0.425,72.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,12-month Tech Support Learnership,48,0,0
+L1419,Male,31,31+,KwaZulu-Natal,38,40,0.95,41.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1420,Female,29,26-30,Western Cape,24,40,0.6,47.1,Not Completed,Not Completed,Not Completed,Further Studies,AWS Solutions Architect (12 weeks),12,0,0
+L1421,Female,26,26-30,Western Cape,37,40,0.925,34.0,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1422,Male,26,26-30,Free State,30,40,0.75,50.7,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1423,Female,27,26-30,KwaZulu-Natal,18,40,0.45,40.1,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1424,Female,26,26-30,KwaZulu-Natal,26,40,0.65,65.0,Completed,Completed,Completed,Self-Employed,AWS Solutions Architect (12 weeks),12,0,0
+L1425,Female,26,26-30,KwaZulu-Natal,38,40,0.95,68.0,Completed,Completed,Completed,Further Studies,12-week AWS re/Start,12,0,0
+L1426,Male,20,16-20,Western Cape,31,40,0.775,75.0,Completed,Completed,Completed,Further Studies,Software Testing QA (12 weeks),12,0,0
+L1427,Female,31,31+,Western Cape,21,40,0.525,37.0,Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1428,Male,24,21-25,Western Cape,35,40,0.875,55.0,Not Completed,Not Completed,Not Completed,Further Studies,AWS Solutions Architect (12 weeks),12,0,0
+L1429,Male,29,26-30,Free State,40,40,1.0,55.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1430,Male,23,21-25,Free State,40,40,1.0,47.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1431,Male,30,26-30,Free State,39,40,0.975,72.5,Completed,Completed,Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1432,Female,26,26-30,Gauteng,28,40,0.7,46.2,Not Completed,Not Completed,Not Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1433,Male,24,21-25,North West,38,40,0.95,59.0,Not Completed,Not Completed,Not Completed,Further Studies,Azure Administrator (8 weeks),8,0,0
+L1434,Female,27,26-30,Gauteng,30,40,0.75,67.3,Not Completed,Completed,Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1435,Male,28,26-30,KwaZulu-Natal,26,40,0.65,81.7,Completed,Completed,Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1436,Female,31,31+,Free State,18,40,0.45,76.2,Not Completed,Not Completed,Not Completed,Entrepreneurship,12-week AWS re/Start,12,0,0
+L1437,Male,25,21-25,KwaZulu-Natal,22,40,0.55,29.2,Not Completed,Not Completed,Not Completed,Entrepreneurship,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1438,Male,24,21-25,Gauteng,27,40,0.675,41.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,AWS Solutions Architect (12 weeks),12,0,0
+L1439,Male,30,26-30,Gauteng,24,40,0.6,41.0,Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1440,Female,26,26-30,North West,27,40,0.675,49.349999999999994,Not Completed,Not Completed,Not Completed,Self-Employed,12-month Tech Support Learnership,48,1,0
+L1441,Female,32,31+,Eastern Cape,35,40,0.875,39.3,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1442,Male,29,26-30,Free State,34,40,0.85,56.0,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1443,Female,30,26-30,Western Cape,33,40,0.825,48.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1444,Female,26,26-30,North West,34,40,0.85,60.0,Completed,Completed,Completed,Further Studies,Software Testing QA (12 weeks),12,0,0
+L1445,Female,27,26-30,Limpopo,37,40,0.925,53.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Azure Administrator (8 weeks),8,1,0
+L1446,Female,29,26-30,Limpopo,36,40,0.9,63.3,Completed,Completed,Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1447,Female,28,26-30,Gauteng,29,40,0.725,56.0,Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1448,Female,28,26-30,Free State,19,40,0.475,49.349999999999994,Not Completed,Not Completed,Not Completed,Further Studies,12-month Tech Support Learnership,48,1,1
+L1449,Female,16,16-20,Eastern Cape,40,40,1.0,53.6,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1450,Female,32,31+,KwaZulu-Natal,31,40,0.775,72.2,Completed,Completed,Completed,Further Studies,12-month Tech Support Learnership,48,0,0
+L1451,Female,20,16-20,Mpumalanga,29,40,0.725,43.5,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1452,Female,31,31+,North West,27,40,0.675,51.5,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1453,Female,37,31+,Mpumalanga,35,40,0.875,36.0,Not Completed,Not Completed,Not Completed,Further Studies,Full-Stack Web Development (24 weeks),24,0,0
+L1454,Male,20,16-20,Western Cape,21,40,0.525,39.0,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1455,Female,29,26-30,North West,36,40,0.9,61.0,Not Completed,Completed,Completed,Entrepreneurship,Software Testing QA (12 weeks),12,0,0
+L1456,Female,27,26-30,Free State,26,40,0.65,53.4,Not Completed,Not Completed,Not Completed,Self-Employed,12-month Tech Support Learnership,48,0,0
+L1457,Male,21,21-25,KwaZulu-Natal,20,40,0.5,50.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,AWS Solutions Architect (12 weeks),12,0,0
+L1458,Male,31,31+,KwaZulu-Natal,18,40,0.45,47.0,Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1459,Female,21,21-25,Gauteng,17,40,0.425,41.0,Not Completed,Not Completed,Not Completed,Further Studies,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1460,Male,31,31+,Gauteng,24,40,0.6,61.0,Completed,Completed,Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1461,Male,25,21-25,Western Cape,29,40,0.725,49.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1462,Male,22,21-25,Eastern Cape,28,40,0.7,53.2,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1463,Male,33,31+,Free State,40,40,1.0,65.3,Completed,Completed,Completed,Entrepreneurship,Full-Stack Web Development (24 weeks),24,0,0
+L1464,Male,27,26-30,Free State,16,40,0.4,41.0,Not Completed,Not Completed,Not Completed,Self-Employed,Azure Administrator (8 weeks),8,0,0
+L1465,Female,31,31+,Mpumalanga,35,40,0.875,53.0,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,1
+L1466,Male,25,21-25,North West,36,40,0.9,59.7,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1467,Male,21,21-25,Limpopo,22,40,0.55,59.2,Not Completed,Not Completed,Not Completed,Seeking Employment,Full-Stack Web Development (24 weeks),24,0,0
+L1468,Male,22,21-25,Free State,40,40,1.0,60.0,Completed,Completed,Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1469,Female,28,26-30,Free State,25,40,0.625,47.0,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1470,Female,25,21-25,North West,38,40,0.95,57.0,Not Completed,Not Completed,Not Completed,Further Studies,Azure Administrator (8 weeks),8,0,0
+L1471,Male,22,21-25,KwaZulu-Natal,25,40,0.625,54.0,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1472,Male,26,26-30,Gauteng,24,40,0.6,44.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1473,Male,31,31+,Western Cape,40,40,1.0,57.0,Not Completed,Not Completed,Not Completed,Further Studies,AWS Solutions Architect (12 weeks),12,0,0
+L1474,Female,29,26-30,Limpopo,37,40,0.925,66.0,Completed,Completed,Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1475,Male,32,31+,Free State,18,40,0.45,48.0,Not Completed,Not Completed,Not Completed,Further Studies,Data Analytics Bootcamp (16 weeks),16,1,0
+L1476,Female,19,16-20,North West,40,40,1.0,53.1,Not Completed,Not Completed,Not Completed,Further Studies,Software Testing QA (12 weeks),12,1,0
+L1477,Female,30,26-30,Eastern Cape,40,40,1.0,35.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1478,Male,24,21-25,Gauteng,35,40,0.875,52.5,Not Completed,Not Completed,Not Completed,Further Studies,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1479,Male,30,26-30,Gauteng,29,40,0.725,30.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,1
+L1480,Female,24,21-25,Gauteng,16,40,0.4,53.0,Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1481,Male,28,26-30,KwaZulu-Natal,23,40,0.575,50.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,AWS Solutions Architect (12 weeks),12,0,0
+L1482,Male,30,26-30,KwaZulu-Natal,25,40,0.625,49.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1483,Male,21,21-25,Free State,16,40,0.4,46.0,Not Completed,Not Completed,Not Completed,Further Studies,12-month Tech Support Learnership,48,0,0
+L1484,Female,20,16-20,Mpumalanga,17,40,0.425,49.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1485,Female,16,16-20,Eastern Cape,23,40,0.575,58.0,Not Completed,Not Completed,Not Completed,Further Studies,Software Testing QA (12 weeks),12,0,0
+L1486,Female,24,21-25,KwaZulu-Natal,37,40,0.925,80.0,Not Completed,Completed,Completed,Further Studies,12-month Tech Support Learnership,48,0,0
+L1487,Female,32,31+,North West,30,40,0.75,35.9,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1488,Male,32,31+,KwaZulu-Natal,38,40,0.95,69.3,Not Completed,Completed,Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1489,Female,28,26-30,North West,22,40,0.55,35.4,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1490,Female,22,21-25,Eastern Cape,38,40,0.95,53.7,Not Completed,Not Completed,Not Completed,Entrepreneurship,Azure Administrator (8 weeks),8,0,0
+L1491,Female,18,16-20,KwaZulu-Natal,27,40,0.675,42.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1492,Female,19,16-20,Free State,40,40,1.0,48.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1493,Female,17,16-20,Limpopo,33,40,0.825,70.0,Completed,Completed,Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1494,Male,25,21-25,Western Cape,34,40,0.85,66.0,Completed,Completed,Completed,Self-Employed,12-month Tech Support Learnership,48,0,0
+L1495,Male,29,26-30,Eastern Cape,29,40,0.725,46.0,Not Completed,Not Completed,Not Completed,Further Studies,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1496,Male,17,16-20,Eastern Cape,19,40,0.475,54.5,Not Completed,Not Completed,Not Completed,Further Studies,Software Testing QA (12 weeks),12,0,0
+L1497,Male,21,21-25,KwaZulu-Natal,33,40,0.825,42.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1498,Male,28,26-30,Gauteng,19,40,0.475,66.2,Not Completed,Not Completed,Not Completed,Further Studies,AWS Solutions Architect (12 weeks),12,0,0
+L1499,Female,29,26-30,Limpopo,22,40,0.55,42.0,Completed,Not Completed,Not Completed,Entrepreneurship,Software Testing QA (12 weeks),12,0,0
+L1500,Female,29,26-30,KwaZulu-Natal,31,40,0.775,33.0,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1501,Female,16,16-20,Eastern Cape,38,40,0.95,49.7,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1502,Male,25,21-25,North West,23,40,0.575,47.0,Not Completed,Not Completed,Not Completed,Further Studies,12-month Tech Support Learnership,48,0,0
+L1503,Male,28,26-30,Limpopo,17,40,0.425,56.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1504,Female,19,16-20,Limpopo,33,40,0.825,51.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,1
+L1505,Female,27,26-30,Gauteng,18,40,0.45,50.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1506,Male,26,26-30,Free State,22,40,0.55,80.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1507,Female,25,21-25,North West,19,40,0.475,55.5,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1508,Male,25,21-25,Eastern Cape,27,40,0.675,40.1,Not Completed,Not Completed,Not Completed,Entrepreneurship,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1509,Male,21,21-25,Western Cape,39,40,0.975,39.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1510,Female,19,16-20,North West,31,40,0.775,52.5,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1511,Female,30,26-30,Free State,25,40,0.625,34.0,Completed,Not Completed,Not Completed,Entrepreneurship,AWS Solutions Architect (12 weeks),12,0,0
+L1512,Female,21,21-25,North West,35,40,0.875,45.6,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1513,Male,28,26-30,KwaZulu-Natal,15,40,0.375,31.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1514,Male,28,26-30,North West,27,40,0.675,80.0,Completed,Completed,Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1515,Male,25,21-25,Limpopo,24,40,0.6,59.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1516,Male,27,26-30,Mpumalanga,23,40,0.575,53.2,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1517,Male,28,26-30,North West,29,40,0.725,53.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,1,0
+L1518,Female,24,21-25,Free State,40,40,1.0,62.0,Completed,Completed,Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1519,Male,17,16-20,Western Cape,17,40,0.425,55.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,12-week AWS re/Start,12,0,0
+L1520,Male,26,26-30,North West,31,40,0.775,56.0,Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1521,Female,27,26-30,Western Cape,22,40,0.55,59.0,Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1522,Female,20,16-20,Free State,21,40,0.525,53.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1523,Male,20,16-20,KwaZulu-Natal,30,40,0.75,60.0,Completed,Completed,Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1524,Female,32,31+,Mpumalanga,40,40,1.0,44.0,Not Completed,Not Completed,Not Completed,Further Studies,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1525,Male,22,21-25,Limpopo,19,40,0.475,62.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1526,Female,30,26-30,Eastern Cape,36,40,0.9,25.0,Not Completed,Not Completed,Not Completed,Further Studies,Software Testing QA (12 weeks),12,0,0
+L1527,Male,16,16-20,Gauteng,34,40,0.85,34.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1528,Male,24,21-25,Eastern Cape,33,40,0.825,53.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1529,Male,31,31+,Eastern Cape,25,40,0.625,41.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1530,Male,23,21-25,Western Cape,15,40,0.375,35.1,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1531,Female,27,26-30,Limpopo,19,40,0.475,43.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1532,Male,37,31+,Western Cape,40,40,1.0,80.0,Completed,Completed,Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,1
+L1533,Male,27,26-30,Limpopo,33,40,0.825,51.2,Not Completed,Not Completed,Not Completed,Entrepreneurship,Data Analytics Bootcamp (16 weeks),16,0,0
+L1534,Female,25,21-25,Gauteng,33,40,0.825,38.7,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1535,Female,26,26-30,Free State,16,40,0.4,40.4,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1536,Female,29,26-30,KwaZulu-Natal,18,40,0.45,48.0,Not Completed,Not Completed,Not Completed,Further Studies,AWS Solutions Architect (12 weeks),12,1,0
+L1537,Female,28,26-30,KwaZulu-Natal,16,40,0.4,49.349999999999994,Not Completed,Not Completed,Not Completed,Entrepreneurship,12-month Tech Support Learnership,48,1,1
+L1538,Male,16,16-20,Limpopo,34,40,0.85,61.0,Completed,Completed,Completed,Entrepreneurship,Full-Stack Web Development (24 weeks),24,0,0
+L1539,Male,27,26-30,Limpopo,37,40,0.925,55.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1540,Female,34,31+,Gauteng,22,40,0.55,48.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1541,Female,21,21-25,KwaZulu-Natal,32,40,0.8,65.0,Completed,Completed,Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1542,Female,20,16-20,Mpumalanga,40,40,1.0,36.0,Completed,Not Completed,Not Completed,Further Studies,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1543,Female,27,26-30,Free State,40,40,1.0,50.0,Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1544,Male,24,21-25,Limpopo,38,40,0.95,56.0,Not Completed,Not Completed,Not Completed,Further Studies,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1545,Female,27,26-30,KwaZulu-Natal,36,40,0.9,61.0,Completed,Completed,Completed,Entrepreneurship,Full-Stack Web Development (24 weeks),24,0,0
+L1546,Female,21,21-25,North West,35,40,0.875,80.0,Not Completed,Completed,Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1547,Male,21,21-25,Western Cape,25,40,0.625,64.0,Completed,Completed,Completed,Entrepreneurship,Cybersecurity Fundamentals (12 weeks),12,0,1
+L1548,Female,32,31+,Eastern Cape,25,40,0.625,60.0,Completed,Completed,Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1549,Female,28,26-30,Limpopo,25,40,0.625,68.0,Completed,Completed,Completed,Self-Employed,Full-Stack Web Development (24 weeks),24,0,0
+L1550,Female,23,21-25,Limpopo,39,40,0.975,51.0,Not Completed,Not Completed,Not Completed,Further Studies,AWS Solutions Architect (12 weeks),12,0,0
+L1551,Male,26,26-30,Western Cape,28,40,0.7,80.0,Completed,Completed,Completed,Further Studies,Software Testing QA (12 weeks),12,0,0
+L1552,Male,27,26-30,North West,17,40,0.425,61.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1553,Male,26,26-30,Gauteng,25,40,0.625,53.1,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,1,0
+L1554,Female,20,16-20,North West,29,40,0.725,63.0,Completed,Completed,Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1555,Male,29,26-30,Limpopo,39,40,0.975,37.1,Not Completed,Not Completed,Not Completed,Entrepreneurship,AWS Solutions Architect (12 weeks),12,0,0
+L1556,Female,29,26-30,Limpopo,28,40,0.7,53.4,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1557,Female,25,21-25,KwaZulu-Natal,19,40,0.475,38.6,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1558,Female,23,21-25,KwaZulu-Natal,27,40,0.675,63.0,Completed,Completed,Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1559,Male,23,21-25,Mpumalanga,25,40,0.625,51.8,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1560,Female,19,16-20,Western Cape,31,40,0.775,57.2,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1561,Female,26,26-30,Mpumalanga,24,40,0.6,48.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,12-month Tech Support Learnership,48,0,0
+L1562,Female,33,31+,Limpopo,26,40,0.65,56.3,Not Completed,Not Completed,Not Completed,Seeking Employment,Full-Stack Web Development (24 weeks),24,0,0
+L1563,Female,27,26-30,Limpopo,27,40,0.675,18.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1564,Female,26,26-30,Mpumalanga,20,40,0.5,49.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1565,Male,26,26-30,Gauteng,28,40,0.7,63.0,Completed,Completed,Completed,Entrepreneurship,Full-Stack Web Development (24 weeks),24,0,0
+L1566,Male,28,26-30,North West,35,40,0.875,34.9,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1567,Female,22,21-25,Free State,27,40,0.675,39.0,Completed,Not Completed,Not Completed,Further Studies,AWS Solutions Architect (12 weeks),12,0,0
+L1568,Female,27,26-30,Free State,31,40,0.775,53.0,Not Completed,Not Completed,Not Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1569,Male,23,21-25,Free State,27,40,0.675,64.5,Completed,Completed,Completed,Further Studies,12-month Tech Support Learnership,48,0,0
+L1570,Male,32,31+,Limpopo,34,40,0.85,48.0,Not Completed,Not Completed,Not Completed,Further Studies,Software Testing QA (12 weeks),12,0,0
+L1571,Female,18,16-20,Limpopo,15,40,0.375,47.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,1
+L1572,Male,26,26-30,Limpopo,15,40,0.375,45.0,Not Completed,Not Completed,Not Completed,Further Studies,Python for Data Science (10 weeks),10,0,0
+L1573,Male,22,21-25,North West,33,40,0.825,53.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,1,0
+L1574,Female,29,26-30,Limpopo,20,40,0.5,30.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1575,Male,23,21-25,Gauteng,31,40,0.775,29.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1576,Female,22,21-25,Mpumalanga,26,40,0.65,33.0,Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,0,0
+L1577,Male,20,16-20,Limpopo,39,40,0.975,50.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1578,Male,29,26-30,Mpumalanga,40,40,1.0,55.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Python for Data Science (10 weeks),10,0,0
+L1579,Female,24,21-25,Limpopo,18,40,0.45,61.6,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1580,Male,31,31+,North West,15,40,0.375,44.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,Data Analytics Bootcamp (16 weeks),16,0,0
+L1581,Female,17,16-20,Eastern Cape,25,40,0.625,63.0,Completed,Completed,Completed,Further Studies,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1582,Male,29,26-30,Free State,39,40,0.975,53.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Azure Administrator (8 weeks),8,0,0
+L1583,Male,26,26-30,Free State,30,40,0.75,43.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Python for Data Science (10 weeks),10,0,0
+L1584,Female,29,26-30,North West,36,40,0.9,64.6,Completed,Completed,Completed,Seeking Employment,12-week AWS re/Start,12,0,0
+L1585,Male,26,26-30,Limpopo,22,40,0.55,47.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Software Testing QA (12 weeks),12,0,0
+L1586,Male,23,21-25,Eastern Cape,36,40,0.9,52.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1587,Female,31,31+,KwaZulu-Natal,27,40,0.675,80.0,Completed,Completed,Completed,Further Studies,AWS Solutions Architect (12 weeks),12,0,0
+L1588,Female,25,21-25,North West,20,40,0.5,41.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1589,Female,26,26-30,Mpumalanga,29,40,0.725,30.1,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1590,Male,23,21-25,Gauteng,32,40,0.8,26.0,Not Completed,Not Completed,Not Completed,Entrepreneurship,12-month Tech Support Learnership,48,0,0
+L1591,Male,20,16-20,Eastern Cape,30,40,0.75,42.3,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1592,Female,33,31+,North West,27,40,0.675,49.349999999999994,Not Completed,Not Completed,Not Completed,Seeking Employment,12-month Tech Support Learnership,48,1,0
+L1593,Male,23,21-25,Western Cape,32,40,0.8,46.0,Not Completed,Not Completed,Not Completed,Further Studies,AWS Solutions Architect (12 weeks),12,0,0
+L1594,Male,31,31+,Gauteng,18,40,0.45,48.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Digital Literacy NQF Level 3 (6 weeks),6,0,0
+L1595,Male,17,16-20,Gauteng,17,40,0.425,59.0,Not Completed,Not Completed,Not Completed,Self-Employed,AWS Solutions Architect (12 weeks),12,0,0
+L1596,Female,27,26-30,Gauteng,15,40,0.375,50.7,Not Completed,Not Completed,Not Completed,Seeking Employment,Data Analytics Bootcamp (16 weeks),16,0,0
+L1597,Female,31,31+,Free State,23,40,0.575,63.0,Not Completed,Not Completed,Not Completed,Seeking Employment,Cybersecurity Fundamentals (12 weeks),12,0,0
+L1598,Female,23,21-25,KwaZulu-Natal,29,40,0.725,53.5,Not Completed,Not Completed,Not Completed,Seeking Employment,AWS Solutions Architect (12 weeks),12,0,0
+L1599,Male,30,26-30,North West,17,40,0.425,73.0,Not Completed,Not Completed,Not Completed,Self-Employed,Python for Data Science (10 weeks),10,0,0

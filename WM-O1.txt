@@ -1,0 +1,138 @@
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+print ("PART A")
+
+# Provided dataset
+df_provided = pd.read_csv('Learner_Performance_Pre.csv')
+
+# Sourced dataset
+df_sourced = pd.read_csv('South_African_Population_by_Province_2023.csv')
+
+#Displaying the first few rows of both datasets
+print("PROVIDED DATASET")
+print(df_provided.head())
+print("\nSOURCED DATASET")
+print(df_sourced.head())
+
+# Checking for basic info
+print("\nPROVIDED DATASET INFO")
+print(df_provided.info())
+print("\nSOURCED DATASET INFO")
+print(df_sourced.info())
+
+# Summary statistics for provided dataset
+print("SUMMARY STATISTICS")
+print(df_provided.describe(include='all'))
+
+print("\nDATA TYPES")
+print(df_provided.dtypes)
+
+print("\nMISSING VALUES")
+print(df_provided.isnull().sum())
+
+print("\nUNIQUE VALUES PER COLUMN")
+for col in df_provided.columns:
+    print(f"{col}: {df_provided[col].nunique()} unique values")
+
+print("\nDUPLICATE ROWS")
+print(df_provided[df_provided.duplicated()])
+
+
+print ("PART B")
+# Create a copy for cleaning
+df_clean = df_provided.copy()
+
+# A. Handling missing values
+print("Missing values before cleaning:")
+print(df_clean.isnull().sum())
+
+# Fill missing gender with mode (most frequent)
+df_clean['gender'] = df_clean['gender'].fillna(df_clean['gender'].mode()[0])
+
+# Fill missing exam_score with median
+df_clean['exam_score'] = pd.to_numeric(df_clean['exam_score'], errors='coerce')
+df_clean['exam_score'] = df_clean['exam_score'].fillna(df_clean['exam_score'].median())
+
+# B. Fix inconsistent categories (region)
+df_clean['region'] = df_clean['region'].str.title()
+
+# C. Handling duplicates
+df_clean = df_clean.drop_duplicates()
+
+# D. Fix outliers and invalid values
+# Fix age outlier (99 -> median)
+df_clean['age'] = np.where(df_clean['age'] > 60, df_clean['age'].median(), df_clean['age'])
+
+# Fix classes_attended > total_classes
+df_clean['classes_attended'] = np.where(
+    df_clean['classes_attended'] > df_clean['total_classes'],
+    df_clean['total_classes'],
+    df_clean['classes_attended']
+)
+
+# E. Convert "eighty" to 80
+df_clean['exam_score'] = df_clean['exam_score'].replace('eighty', 80)
+df_clean['exam_score'] = pd.to_numeric(df_clean['exam_score'])
+
+# F. Correct data types
+df_clean['age'] = df_clean['age'].astype(int)
+df_clean['classes_attended'] = df_clean['classes_attended'].astype(int)
+
+print("\nMissing values after cleaning:")
+print(df_clean.isnull().sum())
+
+# A. Converting categorical to numeric codes
+df_clean['gender_code'] = df_clean['gender'].astype('category').cat.codes
+df_clean['region_code'] = df_clean['region'].astype('category').cat.codes
+df_clean['completion_status_code'] = df_clean['completion_status'].astype('category').cat.codes
+df_clean['career_path_code'] = df_clean['career_path'].astype('category').cat.codes
+
+# B. Normalize numerical features (0-1 scaling)
+from sklearn.preprocessing import MinMaxScaler
+
+scaler = MinMaxScaler()
+df_clean['exam_score_normalized'] = scaler.fit_transform(df_clean[['exam_score']])
+df_clean['age_normalized'] = scaler.fit_transform(df_clean[['age']])
+
+print("TRANSFORMED DATASET")
+print(df_clean[['gender', 'gender_code', 'exam_score', 'exam_score_normalized']].head())
+
+# A. Attendance rate
+df_clean['attendance_rate'] = (df_clean['classes_attended'] / df_clean['total_classes']) * 100
+
+# B. Pass flag (assuming pass score = 50)
+df_clean['pass_flag'] = (df_clean['exam_score'] >= 50).astype(int)
+
+# C. Performance category
+def performance_category(score):
+    if score >= 80: return 'Excellent'
+    elif score >= 70: return 'Good'
+    elif score >= 50: return 'Average'
+    else: return 'Poor'
+
+df_clean['performance_category'] = df_clean['exam_score'].apply(performance_category)
+df_clean['performance_code'] = df_clean['performance_category'].astype('category').cat.codes
+
+print("NEW FEATURES")
+print(df_clean[['learner_id', 'attendance_rate', 'pass_flag', 'performance_category']].head())
+
+# Merge the provided dataset and the sourced dataset
+df_final = pd.merge(
+    df_clean,
+    df_sourced,
+    left_on='region',
+    right_on='Province',
+    how='left'
+)
+
+print("INTEGRATED DATASET SHAPE")
+print(df_final.shape)
+print("\nINTEGRATED DATASET COLUMNS")
+print(df_final.columns.tolist())
+
+# Save the cleaned learner dataset to CSV
+df_final.to_csv('Learner_Performance_Clean.csv', index=False)
+print("Cleaned learner dataset saved as 'Learner_Performance_Clean.csv'")
